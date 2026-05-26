@@ -1,0 +1,13 @@
+# Copyrighted ROM data — users must supply their own
+pacman.zip
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local notes
+NOTES.md
